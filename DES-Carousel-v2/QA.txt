@@ -1,0 +1,23 @@
+Mean absolute RGB difference /255 between source PDF (MuPDF) and SVG (Inkscape); rasterizers differ.
+ngay-06-01 0.779
+ngay-06-02 1.176
+ngay-06-03 1.242
+ngay-06-04 1.069
+ngay-06-05 0.845
+ngay-06-06 1.157
+ngay-07-01 0.810
+ngay-07-02 1.280
+ngay-07-03 1.432
+ngay-07-04 1.588
+ngay-07-05 2.173
+ngay-07-06 1.708
+ngay-07-07 1.362
+ngay-07-08 1.443
+ngay-07-09 1.553
+ngay-08-01 0.747
+ngay-08-02 1.130
+ngay-08-03 0.841
+ngay-08-04 1.014
+ngay-08-05 1.091
+ngay-08-06 0.990
+ngay-08-07 1.320

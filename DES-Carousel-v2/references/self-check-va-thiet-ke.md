@@ -1,0 +1,25 @@
+# Bài học dùng lại — DES Carousel
+Đúc kết từ feedback bài “Mới có thai – 05 chỉ số cần lưu ý” (18/12), “05 điều cần biết về nhịp tim thai” (20/12) và “05 kiểu khí hư khi có thai” (21/12). Quy tắc về nội dung, nhận diện và QA lấy từ chỉ đạo đã nêu; không xem các bìa thử bị chê hoặc bản đang duyệt là mẫu vĩnh viễn.
+
+## Nội dung có giá trị lưu lại
+- Đặt mình vào người mới có thai: họ muốn biết một chỉ số/dấu hiệu là gì, thế nào thường gặp hoặc đáng lưu ý, nếu khác thì có thể nói lên điều gì. Tách điều người đọc **thấy được** khỏi suy luận y khoa.
+- Dạng self-check: title ngắn, nội dung chính rõ ưu tiên, dấu hiệu cụ thể (màu, mùi, kết cấu, triệu chứng, mốc tuần); một đoạn ý nghĩa/gợi ý, một note chỉ khi cần. Không dồn ba khối bằng nhau, hỏi-trả lời máy móc, hoặc CTA “mở phiếu ra dò cùng nhé”.
+- Dùng bảng khi bảng có giá trị đối chiếu trực tiếp (ví dụ nhịp tim theo tuần). Ghi rõ phạm vi tham chiếu, không diễn giải số liệu thành ngưỡng chẩn đoán chung. Bỏ đoạn giải thích lặp lại, giữ ghi chú ngắn dưới bảng.
+- Tính cảnh báo vừa đủ: không hù dọa, không dùng khẳng định chẩn đoán từ màu đơn lẻ. Với dấu hiệu cần được đánh giá, đặc biệt ra máu thai kỳ/rỉ ối, giữ lời khuyên an toàn ngắn trong note thay vì bỏ hẳn. Không lặp “cần làm gì” ở mọi trang.
+- Kiểm nguồn y khoa có thẩm quyền cho từng claim. Lưu link và phạm vi bằng chứng ở README/ghi chú riêng, không thêm dòng nguồn vào PNG nếu user không muốn. Ví dụ khí hư thai kỳ: [NHS](https://www.nhs.uk/pregnancy/common-symptoms/vaginal-discharge/), [NHS dấu hiệu khí hư](https://www.nhs.uk/symptoms/vaginal-discharge/), [RCOG ra máu/đau thai sớm](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/bleeding-andor-pain-in-early-pregnancy/). Các ví dụ không thay thế việc tra lại khi nội dung y khoa thay đổi.
+
+## Hệ hình ảnh và typography
+- Ảnh bìa là poster social, không phải bảng UI. Câu đọc theo thứ tự tự nhiên, key nhận diện trong 1–2 giây bằng tương phản kích thước/độ đậm. Số 05 có thể đứng độc lập hoặc gắn một khối chữ, không bắt buộc đóng trong vòng tròn. Bìa A khí hư từng được chọn nhưng sau đó user yêu cầu cải thiện tiếp, nên không lấy làm master đã chốt.
+- Khi dùng shape số ở trang ruột, nhìn mẫu chính xác: mẫu Day07 có bóng/ring và nét sáng cong; mẫu “Mới có thai” dùng thẻ vuông bo góc với nét phản quang, vạch note mảnh. Không đổi chúng thành mảng hồng phẳng hoặc có bóng chữ. Không tạo thêm doodle/trang trí phụ. Dùng #F16891 đúng thương hiệu; các sắc độ có sẵn của nền/shape được giữ, không tự invent hồng đậm.
+- Khi brief đòi hỏi art/lettering, xem hình thật để học bố cục, nhịp chữ, khoảng thở và phân cấp, không lấy font khác về thay. **Giữ đúng Nunito trên bìa và ảnh ruột; weight đậm/nhạt tùy ý.** Đổi cỡ, weight, khoảng cách chữ và cách ngắt dòng để tạo cá tính; không bóp, kéo giãn hay vẽ lại dạng glyph. Kiểm dấu tiếng Việt và giữ chữ chỉnh được khi có thể; nếu chuyển outline, dùng outline nguyên dạng từ Nunito.
+- Tham khảo nhịp và tỷ lệ chữ, không sao chép nguyên poster: [TÍCH CHỮ – EP.01](https://www.behance.net/gallery/223044139/TICH-CH-EP01), [Tem Phiếu Typeface](https://www.behance.net/gallery/228856541/Tem-Phiu-Typeface-Bold-Display), [Typography Poster Collection](https://www.behance.net/gallery/183606621/Typography-Poster-Collection). Nguồn tham khảo không phải tài sản đã mua/licensed.
+- Bố cục ruột ưu tiên chữ thoáng, tách title/đặc điểm/ý nghĩa/note ra bằng spacing và weight. Vạch dọc hồng mảnh cho note thay vì nền hồng đậm. Nếu chữ dính, giảm câu thừa hoặc giảm một chút hình trước khi thu font; vẫn đảm bảo hình có thể hiểu được. Không tự ý bỏ thông tin cần thiết để vừa khung.
+- Minh họa phù hợp đúng chủ đề, kích thước đủ đọc nhưng không lấn chữ. Dạng vết dịch: khi user muốn chỉ dịch và màu, không thêm quần lót hoặc icon; hình organic mỏng/loang, phân biệt độ trong, độ đặc, vón, bọt và màu lẫn máu, không vẽ mọi mẫu cùng một blob giống kẹo/viên sỏi. Màu đối tượng có thể khác brand để phản ánh y khoa. Đối chiếu hình tham khảo clinical/educational, không chẩn đoán chỉ qua hình.
+- Nhân vật: dùng vector gốc của một bộ, không mix tóc/màu/biểu cảm; kiểm đối chiếu nguyên tay, cổ tay, khớp vai, hướng mắt, tỷ lệ mặt, dấu mắt không trợn, ngón tay đủ theo góc nhìn. Dùng pose phù hợp thay vì tái sử dụng cứng một dáng cho tất cả nội dung; nếu user chê lỗi nhân vật thì khoanh vùng chỉ sửa nhân vật, bảo toàn title đã chốt.
+
+## Cổng bàn giao
+- Bổ sung 24/12: dùng [sáu phương pháp DES](agency-methods-des.md) cho bảng căn cứ, đi qua mắt người xem, kiểm chất lượng cuối và giữ đúng phạm vi sửa; không lặp thêm một cổng kiểm khác.
+1. Chọn proof mẫu đã chốt (không chọn bản gần nhất nếu bản đó chưa được duyệt); nhìn cả ảnh đầy đủ và cỡ điện thoại.
+2. Rà bản PNG thực tế 1080 và 360: dấu tiếng Việt, chữ không chạm shape, baseline, khoảng thở, tỉ lệ ảnh, vết dịch, nhân vật rõ tay/mắt/đường viền. Kiểm cả sáu ảnh, không chỉ bìa.
+3. Nếu một mục có lỗi, sửa và render lại rồi mới gửi. Đối chiếu đúng yêu cầu sửa, không thay phần đã chốt.
+4. Bàn giao 6 PNG + SVG chỉnh được hoặc nguồn tương ứng; giữ file gốc nguyên vẹn, ghi nguồn ngoài ảnh; patch skill khi user yêu cầu. Không tự up Git khi chưa có lệnh.
