@@ -22,3 +22,11 @@ description: Dựng carousel Sản Phụ Khoa Màu Hồng, dùng nguyên mẫu n
 - Đọc [sáu phương pháp DES](references/agency-methods-des.md): lúc lên nội dung dùng Visual Storyteller, Persona Walkthrough và Clinical Evidence/Research; lúc thiết kế dùng giá trị lưu/vuốt của Carousel Growth (không tự đăng); lúc kiểm dùng Finish-Gate; khi sửa dùng Feedback Synthesizer. Dùng cùng quy tắc mẫu/brand ở trên, không cài agent ngoài.
 - Số nằm trên nền hồng thương hiệu phải trắng; từ khóa và 05 có tầng chính/phụ rõ. Ưu tiên hình giải thích, khai triển chữ viết tắt ở lần đầu. Sửa riêng phần anh yêu cầu và kiểm phần giữ nguyên.
 - Cổng bàn giao bắt buộc bằng PNG thật 1080/360, bằng chứng từng slide, đối chiếu bản đúng; nguồn/căn cứ và credit ảnh giữ riêng, không in lên PNG.
+
+## 24/12/2026 — Mẫu giấy lưới hồng Popup V15 (đã chốt)
+- Template thứ hai, độc lập Day06–08: [Cửa sổ lưới](templates/cua-so-luoi/README.md). Chọn chỉ khi brief phù hợp; không tự đổi style của bộ cũ.
+- Bài [06 kiểu đau bụng khi có thai cần lưu ý](bai-da-chot/2026-12-24-dau-bung/README-Illustrator.md) đã chốt V15. Mở PNG/nguồn và so trực tiếp; 8 hình tại png/, SVG có lớp + bitmap liên kết duy nhất.
+- Canvas 1080²; nền ngoài trắng #FFFFFF→#FBD5D5 dọc + lưới đen; card trắng x117 y131 833×782 radius64, shadow lệch13px, stroke #121212 **2px trên các lớp blur**. Chính xác 2 mảng organic peach #F6D4C4/hồng #F7AFC6 Gaussian sigma25px, clip, vị trí curated theo trang, không shape cứng.
+- Title ruột x164 y280 w752, gap X–title 35px, số và heading Nunito Black trắng trên #F16891; số tách divider. CTA/subtitle navy chỉ mẫu này; bìa chữ trọng tâm KHI CÓ THAI 55px/900 và CẦN LƯU Ý 40px/700 (thay nội dung tương ứng). Body Nunito 36/34px, line-height 49/46. Footer riêng x169 y875, duy nhất #SảnphụkhoaMàuHồng; note khác chừa 24–32px thực, không dính footer. Không doodle.
+- Minh họa y khoa chỉ vùng cơ thể cần diễn giải; khu vực đau dùng marker/dashed outline đã duyệt, không đồng nhất dấu hiệu với chẩn đoán, kiểm đúng bên mẹ và giai đoạn thai. Cảnh báo cấp cứu tách khối rõ. Căn cứ y khoa trong notes riêng; không in nguồn lên ảnh.
+- Rà khung 1080/360 + so pixel/SVG trước sửa (chỉ hay đổi phần được yêu cầu). Bản chốt lưu nguồn; không giữ render nháp trong Git. Chưa có Illustrator native, không tuyên bố .ai đã tạo.
